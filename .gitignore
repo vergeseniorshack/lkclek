@@ -1,0 +1,9 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+/target
+.kick_token
+config.toml
+# Written next to the config while the bot runs.
+*.jsonl
+*.jsonl.1
+.heartbeat
+.heartbeat.tmp

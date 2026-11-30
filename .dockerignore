@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+target/
+.git/
+.github/
+data/
+.kick_token
+config.toml
+*.jsonl
+*.md
+!README.md
